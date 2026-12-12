@@ -11,3 +11,12 @@
         "fields": [("ACHIEVEMENT_NAME", "Name", "text"), ("ACHIEVEMENT_YEAR", "Year", "int")],
         "cols": ["ACHIEVEMENT_ID", "ACHIEVEMENT_NAME", "ACHIEVEMENT_YEAR"]
     },
+
+
+    "Stadium": {
+        "table": "STADIUM", "pk": "STADIUM_ID",
+        "fields": [("STADIUM_NAME", "Name", "text"), ("LOCATION", "Location", "text"), ("CAPACITY", "Capacity", "int"), ("OPENED_YEAR", "Year", "int")],
+        "cols": ["STADIUM_ID", "STADIUM_NAME", "LOCATION", "CAPACITY", "OPENED_YEAR"]
+    }
+
+};
