@@ -19,4 +19,23 @@
         "cols": ["STADIUM_ID", "STADIUM_NAME", "LOCATION", "CAPACITY", "OPENED_YEAR"]
     }
 
+}
+
+"Stadium": {
+        "table": "STADIUM",
+        "pk": "STADIUM_ID",
+        "icon": "🏟",
+        "fields": [
+            ("STADIUM_NAME", "Stadium name", "text"),
+            ("LOCATION", "Location", "text"),
+            ("CAPACITY", "Capacity", "integer"),
+            ("OPENED_YEAR", "Opened year", "integer"),
+        ],
+        "columns": [
+            "STADIUM_ID", "STADIUM_NAME", "LOCATION",
+            "CAPACITY", "OPENED_YEAR"
+        ],
+    },
 };
+
+
